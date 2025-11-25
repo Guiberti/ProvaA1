@@ -1,0 +1,35 @@
+### Variáveis de ambiente
+@baseUrl = http://localhost:5000
+
+### Listar todos os chamados
+GET {{baseUrl}}/api/chamado/listar
+
+### Cadastrar um novo chamado
+POST {{baseUrl}}/api/chamado/cadastrar
+Content-Type: application/json
+
+{
+  "descricao": "Manutenção Mouse"
+}
+
+### Alterar status resolvido
+PUT {{baseUrl}}/api/chamado/alterar/dd57c878-b667-457a-b1b2-07443ee1e115
+Content-Type: application/json
+
+{
+  "status": "Resolvido"
+}
+
+### Alterar status em atendimento
+PUT {{baseUrl}}/api/chamado/alterar/ddbde8a3-84f1-44b7-b034-5c1d83522393
+Content-Type: application/json
+
+{
+  "status": "Em atendimento"
+}
+
+### Listar chamados resolvidos
+GET {{baseUrl}}/api/chamado/resolvidos
+
+### Listar chamados não resolvidos
+GET {{baseUrl}}/api/chamado/naoresolvidos
